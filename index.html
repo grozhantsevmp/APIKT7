@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Локальное файловое хранилище</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Галерея файлов</h1>
+
+    <section class="upload-controls">
+      <label id="dropZone" class="drop-zone" for="fileInput">
+        Перетащите файлы сюда или нажмите для выбора
+      </label>
+      <input id="fileInput" type="file" multiple>
+    </section>
+
+    <section class="filters">
+      <label>
+        <span>Фильтр по типу</span>
+        <select id="typeFilter">
+          <option value="">Все типы</option>
+        </select>
+      </label>
+      <label>
+        <span>Фильтр по размеру (байт)</span>
+        <input id="sizeFilter" type="number" min="0" placeholder="Максимальный размер">
+      </label>
+    </section>
+
+    <section>
+      <ul id="filesList" class="files-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
